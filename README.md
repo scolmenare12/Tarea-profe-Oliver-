@@ -5,6 +5,3 @@
 arroz con pollo y tajada 
 
 
-## Segundo commit 
-
-pasta con carne molida 
