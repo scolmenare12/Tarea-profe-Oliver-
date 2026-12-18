@@ -1,2 +1,7 @@
 # Tarea-profe-Oliver-
-no se xd
+
+## Primer commit 
+
+arroz con pollo y tajada 
+
+
